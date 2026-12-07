@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.db
+.env
+.env.local
+.env.*
+!.env.example
+!.env.worker.example
+.venv/
+node_modules/
+.vercel/
+dist/
